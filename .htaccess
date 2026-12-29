@@ -1,0 +1,4 @@
+# Send every request to the public folder, so .env, src and database files
+# can never be opened in a browser.
+RewriteEngine On
+RewriteRule ^(.*)$ public/$1 [L]
